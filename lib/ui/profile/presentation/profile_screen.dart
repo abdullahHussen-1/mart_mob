@@ -2,11 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
-
-import '../../../model/order_status.dart';
-import '../../../provider/provider_setup.dart';
-import '../../../utils/app_colors.dart';
-import '../../../utils/app_styles.dart';
+import 'package:mart_mob/model/order_status.dart';
+import 'package:mart_mob/provider/provider_setup.dart';
+import 'package:mart_mob/utils/app_colors.dart';
+import 'package:mart_mob/utils/app_styles.dart';
 
 class ProfileScreen extends ConsumerStatefulWidget {
   const ProfileScreen({super.key});
@@ -20,7 +19,6 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
   void initState() {
     super.initState();
 
-    /// ref.read(orderProvider.notifier).loadMockOrders();
     Future(() {
       ref.read(orderProvider.notifier).loadMockOrders();
     });
@@ -252,7 +250,7 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
               borderRadius: BorderRadius.circular(4),
             ),
             child: Text(
-              order.status.displayName,
+              OrderStatus.delivered.displayName,
               style: AppTextStyles.caption.copyWith(
                 color: order.status == OrderStatus.delivered
                     ? AppColors.success

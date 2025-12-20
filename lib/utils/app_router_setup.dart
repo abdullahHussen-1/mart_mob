@@ -10,6 +10,7 @@ import '../ui/home/presentation/home_screen.dart';
 import '../ui/product/presentation/product_details_screen.dart';
 import '../ui/profile/presentation/profile_screen.dart';
 import '../ui/splash/splash_screen.dart';
+import '../ui/tracking/presentation/order_tracking_screen.dart';
 
 final routerProvider = Provider<GoRouter>((ref) {
   final authState = ref.watch(authProvider);
@@ -53,10 +54,10 @@ final routerProvider = Provider<GoRouter>((ref) {
         path: '/checkout',
         builder: (context, state) => const CheckoutScreen(),
       ),
-      /*GoRoute(
+      GoRoute(
         path: '/tracking',
         builder: (context, state) => const OrderTrackingScreen(),
-      ),*/
+      ),
       GoRoute(
         path: '/profile',
         builder: (context, state) => const ProfileScreen(),

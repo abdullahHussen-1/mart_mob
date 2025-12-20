@@ -78,7 +78,9 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
           ),
           IconButton(
             icon: const Icon(Icons.person_outline),
-            onPressed: () => context.push('/profile'),
+            onPressed: () {
+              context.push('/profile');
+            },
           ),
         ],
       ),
