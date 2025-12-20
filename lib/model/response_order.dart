@@ -13,13 +13,13 @@ class Order extends Equatable {
   final double deliveryFee;
   final double total;
   final Address address;
-  final OrderStatus status;
+  OrderStatus status;
   final DateTime createdAt;
   final String? estimatedTime;
   final String? driverName;
   final String? driverPhone;
 
-  const Order({
+  Order({
     required this.id,
     required this.userId,
     required this.items,
